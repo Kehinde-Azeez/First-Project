@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Premium Todo App</title>
+    <!-- Add SEO Meta Tags -->
+    <meta name="description" content="A premium and dynamic task management application built with vanilla JavaScript.">
+    
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Ionicons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob top-left"></div>
+        <div class="blob bottom-right"></div>
+    </div>
+    
+    <main class="app-container">
+        <header>
+            <h1>TaskFlow</h1>
+            <p class="subtitle">Organize your workflow.</p>
+        </header>
+
+        <form id="todo-form" class="input-group">
+            <input type="text" id="todo-input" placeholder="What needs to be done?" autocomplete="off" />
+            <button type="submit" id="add-btn" aria-label="Add task">
+                <ion-icon name="add-outline"></ion-icon>
+            </button>
+        </form>
+
+        <div class="filter-tabs">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="active">Active</button>
+            <button class="filter-btn" data-filter="completed">Completed</button>
+        </div>
+
+        <ul id="todo-list" class="todo-list">
+            <!-- Tasks are dynamically inserted here -->
+        </ul>
+
+        <footer>
+            <span id="task-count">0 tasks left</span>
+            <button id="clear-completed" class="clear-btn" aria-label="Clear completed tasks">Clear completed</button>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
